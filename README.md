@@ -70,33 +70,33 @@ node ./benchmark [arguments (optional)]
 > You can also extend the comparison table with percentage values based on fastest result; `benchmark compare -p`
 # Benchmarks
 
-* __Machine:__ linux x64 | 4 vCPUs | 15.3GB Mem
-* __Node:__ `v24.23.0`
-* __Run:__ Tue Dec 01 2026 15:17:50 GMT+0000 (Coordinated Universal Time)
+* __Machine:__ linux x64 | 4 vCPUs | 15.6GB Mem
+* __Node:__ `v24.24.0`
+* __Run:__ Fri Jan 01 2027 06:15:28 GMT+0000 (Coordinated Universal Time)
 * __Method:__ `autocannon -c 100 -d 40 -p 10 localhost:3000` (two rounds; one to warm-up, one to measure)
 
 |                          | Version  | Router | Requests/s | Latency (ms) | Throughput/Mb |
 | :--                      | --:      | --:    | :-:        | --:          | --:           |
-| 0http                    | 4.4.0    | ✓      | 156988.8   | 5.87         | 28.00         |
-| restana                  | v5.2.0   | ✓      | 154483.2   | 5.92         | 27.55         |
-| node-http                | v24.23.0 | ✗      | 149209.6   | 6.28         | 26.61         |
-| polka                    | 0.5.2    | ✓      | 148236.8   | 6.35         | 26.44         |
-| connect                  | 3.7.0    | ✗      | 141971.2   | 6.54         | 25.32         |
-| micro                    | 10.0.2   | ✗      | 135791.2   | 6.85         | 24.22         |
-| fastify                  | 5.12.8   | ✓      | 135172.8   | 6.90         | 24.23         |
-| connect-router           | 2.3.0    | ✓      | 130848.8   | 7.10         | 23.34         |
-| h3                       | 1.15.11  | ✗      | 125352.0   | 7.51         | 22.35         |
-| h3-router                | 1.15.11  | ✓      | 120513.6   | 7.82         | 21.49         |
-| hono                     | 4.13.23  | ✓      | 119374.4   | 7.88         | 19.58         |
-| koa                      | 3.3.0    | ✗      | 103619.2   | 9.17         | 18.48         |
-| adonisjs                 | 7.8.1    | ✓      | 97768.0    | 9.65         | 17.44         |
-| koa-router               | 14.0.0   | ✓      | 95860.8    | 9.86         | 17.10         |
-| express                  | 5.3.0    | ✓      | 81614.4    | 11.85        | 14.56         |
-| hapi                     | 21.4.14  | ✓      | 80507.2    | 12.02        | 14.36         |
-| microrouter              | 3.1.3    | ✓      | 75094.4    | 12.84        | 13.39         |
-| srvx                     | 0.10.1   | ✗      | 73635.2    | 13.07        | 14.32         |
-| express-with-middlewares | 5.3.0    | ✓      | 64906.0    | 14.90        | 24.14         |
-| fastify-big-json         | 5.12.8   | ✓      | 21604.4    | 45.77        | 248.59        |
-| trpc-router              | 11.35.1  | ✓      | 19767.9    | 50.07        | 4.51          |
+| 0http                    | 4.4.0    | ✓      | 74286.4    | 12.89        | 13.25         |
+| h3                       | 1.15.11  | ✗      | 68097.2    | 14.11        | 12.14         |
+| restana                  | v5.2.0   | ✓      | 67098.8    | 14.41        | 11.97         |
+| h3-router                | 1.15.11  | ✓      | 64208.0    | 15.08        | 11.45         |
+| node-http                | v24.24.0 | ✗      | 60482.4    | 16.06        | 10.79         |
+| connect                  | 3.7.0    | ✗      | 59572.0    | 16.26        | 10.62         |
+| fastify                  | 5.12.10  | ✓      | 58060.0    | 16.72        | 10.41         |
+| polka                    | 0.5.2    | ✓      | 57907.2    | 16.77        | 10.33         |
+| micro                    | 10.0.2   | ✗      | 56544.0    | 17.20        | 10.08         |
+| connect-router           | 2.3.0    | ✓      | 53480.0    | 18.18        | 9.54          |
+| hono                     | 4.13.28  | ✓      | 45830.4    | 21.33        | 7.52          |
+| adonisjs                 | 7.8.1    | ✓      | 42258.4    | 23.16        | 7.54          |
+| koa                      | 3.3.1    | ✗      | 40233.0    | 24.37        | 7.18          |
+| express                  | 5.3.0    | ✓      | 35736.6    | 27.45        | 6.37          |
+| hapi                     | 21.4.15  | ✓      | 35182.4    | 27.93        | 6.27          |
+| koa-router               | 14.0.0   | ✓      | 34550.0    | 28.45        | 6.16          |
+| srvx                     | 0.10.1   | ✗      | 31691.4    | 31.04        | 6.17          |
+| microrouter              | 3.1.3    | ✓      | 30334.0    | 32.46        | 5.41          |
+| express-with-middlewares | 5.3.0    | ✓      | 29459.2    | 33.43        | 10.96         |
+| fastify-big-json         | 5.12.10  | ✓      | 16745.0    | 59.19        | 192.65        |
+| trpc-router              | 11.37.2  | ✓      | 12950.4    | 76.62        | 2.95          |
 | restify                  | 11.1.0   | ✓      | N/A        | N/A          | N/A           |
 | whatwg-node-server       | 0.10.18  | ✗      | N/A        | N/A          | N/A           |
